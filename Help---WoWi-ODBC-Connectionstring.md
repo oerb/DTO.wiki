@@ -1,4 +1,4 @@
-# ANLEITUNG   WoWi-ODBC-Connectionstring
+# ANLEITUNG   
 _(Diese Anleitung wurde unter Windows 7 getestet.)_
 
  
