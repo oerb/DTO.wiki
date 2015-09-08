@@ -37,5 +37,5 @@ mit der rechten Maustaste auf die Echtdatenbank und dann
 
 auf ODBC-DSN anlegen.
 
-
+![WOWI ODBC Screenshot](https://github.com/oerb/DTO/blob/master/OutlookAddIn-MailForm/Resources/WoWi-Access-ODBC.png)
 
