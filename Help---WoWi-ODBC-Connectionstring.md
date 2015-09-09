@@ -13,6 +13,8 @@ Syntax geschrieben werden:
 
 `Dsn=wowi_DBEcht;uid=admin;pwd=admin`
 
+Der Anmeldestring wird jedoch automatisch zusammengebaut aus den Feldern darunter.
+
 Den Benutzerdatenquellennamen kann man 
 
 herausfinden, indem man die Systemsteuerung aufruft
